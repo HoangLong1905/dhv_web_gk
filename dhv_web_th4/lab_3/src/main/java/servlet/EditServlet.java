@@ -65,6 +65,6 @@ public class EditServlet extends HttpServlet {
 
         dao.updateRecord(record);
 
-        response.sendRedirect(
-                request.getContextPath() + "/index.jsp");        }
+        response.sendRedirect("index.jsp");        
+        }
 }

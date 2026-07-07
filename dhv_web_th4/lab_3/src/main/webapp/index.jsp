@@ -48,7 +48,6 @@ td{
 </head>
 <body>
 
-<!-- FORM NHẬP DỮ LIỆU -->
 <div style="width:100%;display:flex;justify-content:center;">
     <div style="width:1000px;background:#eaf5d7;padding:20px;">
 
@@ -91,7 +90,6 @@ td{
 
 <br>
 
-<!-- DANH SÁCH SINH VIÊN -->
 <div style="width:100%;display:flex;justify-content:center;">
 
     <div style="width:1000px;background:#f5f1d7;padding:20px;">
